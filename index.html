@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Muhammadan Quran</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0f0e;
+      color: #f5f5f5;
+    }
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f2f28;
+      border-bottom: 1px solid #d4af37;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #d4af37;
+    }
+    nav a {
+      margin-left: 20px;
+      color: #f5f5f5;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(#0f2f28, #0a0f0e);
+    }
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #d4af37;
+    }
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 16px;
+      color: #dcdcdc;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      background: #d4af37;
+      color: #0a0f0e;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: #11221e;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #d4af37;
+    }
+    footer {
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid #d4af37;
+      background: #0f2f28;
+      color: #dcdcdc;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">📖 Muhammadan Quran</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#mission">Mission</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>A Spiritual Modern Quran Experience</h1>
+  <p>Muhammadan Quran offers a calm, elegant, bilingual platform to read, listen, and reflect on the Holy Quran.</p>
+  <button class="btn">Start Now</button>
+</section>
+
+<section id="features">
+  <h2>Features</h2>
+  <div class="features">
+    <div class="card">📖 Reading Mode</div>
+    <div class="card">🎧 Recitation</div>
+    <div class="card">🔍 Search</div>
+    <div class="card">📌 Bookmarks</div>
+    <div class="card">🌐 Bilingual</div>
+    <div class="card">✨ Spiritual UI</div>
+  </div>
+</section>
+
+<section id="mission">
+  <h2>Mission & Vision</h2>
+  <p>To provide a serene digital Quran experience that reflects prophetic beauty and calmness.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>For collaboration or support, reach out anytime.</p>
+</section>
+
+<footer>
+  © <span id="year"></span> Muhammadan Quran — All Rights Reserved
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
